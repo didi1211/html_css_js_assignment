@@ -1,4 +1,4 @@
-.theme-switch {
+.theme-switch-wrapper {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -7,7 +7,7 @@
         cursor: pointer;
     }
 
-    .switch {
+    .theme-switch {
         position: relative;
         display: inline-block;
         width: 50px;

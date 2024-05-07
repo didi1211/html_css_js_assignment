@@ -1,63 +1,85 @@
-header {
-    padding: 1rem 0;
+#showcase {
+    background: $gradient-background;
+
+    @include lg {
+        padding-top: 40px;
+    }
 
     .container {
         display: grid;
-        align-items: center;
-
         grid-template-columns: 1fr auto;
-        grid-template-areas:    "logo mobile"
-                                "nav nav";
+        grid-template-areas:    "img"
+                                "content";
+
+        @include md {
+            grid-template-columns: 1fr 1fr;
+            align-items: end;
+            grid-template-areas: "content img";
+            gap: 50px;
+        }
 
         @include lg {
-            gap: 50px;
-            grid-template-columns: auto 1fr auto auto;
-            grid-template-areas: "logo nav switch signin";
+            align-items: stretch;
+            gap: 100px;
         }
 
-        #logo {
-            grid-area: logo;
-        }
-    
-        #main-navbar {
-            grid-area: nav;
-            display: none;
-            height: 0%;
-            overflow: hidden;
-            gap: 20px;
+        .content {
+            grid-area: content;
+            text-align: center;
+            padding: 20px;
 
             @include lg {
-                height: 100%;
+                text-align: left;
+                display: grid;
+                grid-template-rows: auto auto 1fr auto;
+                padding: 0;
+            }
+
+            h1 {
+                @include h1;
+
+                @include lg {
+                    @include d4;
+                    padding-top: 80px;
+                }
+            }
+
+            .download-app {
                 display: flex;
-                align-items: center;
-            }
-        }
-    
-        #theme-mode {
-            grid-area: switch;
-            display: none;
+                justify-content: center;
+                gap: 20px;
+                margin: 40px 0;
 
-            @include lg {
-                display: block;
-            }
-        }
-    
-        #signin-up {
-            grid-area: signin;
-            display: none;
+                @include lg {
+                    justify-content: flex-start;
+                }
 
-            @include lg {
-                display: block;
+                img {
+                    width: 100%;
+                }
             }
-        }
-    
-        #mobile-button {
-            grid-area: mobile;
-            display: block;
 
-            @include lg {
-                display: none;
+            .more {
+                margin-bottom: 20px;
+                @include text-m;
+
+                i {
+                    margin-right: 8px;
+                }
             }
         }
+
+        #showcase-image {
+            grid-area: img;
+            align-items: baseline;
+            width: 100%;
+            padding: 20px 40px;
+
+
+            @include md {
+                padding: 0;
+            }
+        }
+
     }
 }
