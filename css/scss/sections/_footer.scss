@@ -1,0 +1,49 @@
+#footer{
+
+    background-color: pink;
+
+    text-align: center;
+
+        .download-app, .apps {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 60px 0;
+            
+        }
+
+       
+        
+
+        .menu-links{
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            
+            
+        }
+
+        .logo{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin: 50px 0;
+        }
+        
+        p{
+            @include text-s
+            
+
+        }
+        
+
+
+   
+
+
+
+
+    
+    
+}
