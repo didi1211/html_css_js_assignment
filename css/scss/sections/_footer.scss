@@ -47,3 +47,82 @@
     
     
 }
+
+#footer-contact{
+
+    background-color: black;
+    
+
+    .container{
+
+        display: flex; 
+
+        .content{
+
+            
+
+
+            .logo{
+                display: flex;
+                justify-content: left;
+                align-items: left;
+                gap: 10px;
+                margin: 50px 0;
+            }
+
+            text-align: left;
+
+             
+
+                    
+                h4{
+                    color: white;
+                }
+
+             
+                form{
+
+                    align-items: flex-start;
+
+                    .input-group{
+                        display: grid;
+                    }
+
+
+                    
+
+                } 
+
+            }
+
+
+    
+            .menu-links{
+                
+                display: grid;
+
+
+                
+                
+                
+            }
+
+
+    
+           
+
+    }
+
+
+        
+        
+        
+
+
+   
+
+
+}
+
+    
+    

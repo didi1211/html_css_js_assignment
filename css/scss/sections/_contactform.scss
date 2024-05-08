@@ -1,8 +1,7 @@
 #contactform{
 
-    background-color: $gray-800;
-
-
+    background-color: $gray-100;
+    
 
     
 
@@ -10,18 +9,25 @@
 
         display: flex;
         
+        
 
        
 
         .contact-us{
+            
+            margin-right: 100px;
 
-            margin: 50px;
+            margin: 100px;
+
+           
+            
 
             .menu-links{
 
                 display: flex;
                 align-items: center;
                 gap: 15px;
+                margin-bottom: 40px;
 
                 i {
                     color: $gray-600;
@@ -31,11 +37,37 @@
                 
             }
 
+            h1{
+                padding-bottom: 40px;
+            }
+
             .content{
 
-                .icons{
+                
+  
+
+                .text-1, .text-2{
+                    display: flex;
+                    gap: 25px;
+                    margin-bottom: 70px;
+
+                    i{
+                    padding-left: 10px;
+                    }
                     
-                i{
+                    
+                }
+
+                
+
+               
+
+                
+
+                .icons{
+
+                img, i{
+                   
                     color: $primary;
                     display: flex;
                     justify-content: center;
@@ -44,8 +76,10 @@
                     height: 60px;
                     width: 60px;
                     @include shadow-s;
-
                 }
+                    
+                    
+             
 
                 }
 
@@ -66,25 +100,28 @@
         
 
         form{
-            background-color: palevioletred;
 
-            
-            width: 50%;
-            padding: 60px;
+            background-color: palevioletred;
+            width: 40%;
+            margin-top: 100px;
+           
+
             
             .content{
 
 
+                margin: 50px;
 
-                 
+                h2{
+                    margin-bottom: 40px;
+
+                }
 
                 .input-group{
                     display: grid;
+                    margin-bottom: 20px;
+                    
                 }
-
-
-
-
 
 
             }
