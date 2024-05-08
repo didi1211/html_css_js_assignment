@@ -4,6 +4,7 @@ a {
     text-decoration: none;
     transition: all 0.25s ease-in-out;
     display: inline-block;
+    font-family: $font-manrope;
     
     &:hover {
         text-decoration: underline;
@@ -26,4 +27,50 @@ a {
         color: $primary !important;
         text-decoration: none;
     }
+}
+
+.home-link {
+    
+    line-height: 130%;
+    font-weight: 400;
+    color: $gray-600;
+    font-family: $font-manrope;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.25s ease-in-out;
+   
+    
+
+    &:hover,
+    &:active,
+    &:focus,
+    .active {
+        color: $primary !important;
+        text-decoration: none;
+    }
+
+
+}
+
+.contact-link {
+    
+    line-height: 130%;
+    font-weight: 400;
+    color: $gradient-primary;
+    font-family: $font-manrope;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.25s ease-in-out;
+
+    
+
+    &:hover,
+    &:active,
+    &:focus,
+    .active {
+        color: $primary !important;
+        text-decoration: none;
+    }
+
+
 }

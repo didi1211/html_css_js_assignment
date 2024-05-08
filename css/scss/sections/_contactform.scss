@@ -1,12 +1,93 @@
 #contactform{
 
+    background-color: $gray-800;
+
+
+
+    
+
     .container{
 
         display: flex;
+        
+
+       
+
+        .contact-us{
+
+            margin: 50px;
+
+            .menu-links{
+
+                display: flex;
+                align-items: center;
+                gap: 15px;
+
+                i {
+                    color: $gray-600;
+
+                    
+                }
+                
+            }
+
+            .content{
+
+                .icons{
+                    
+                i{
+                    color: $primary;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    border-radius: 50%;
+                    height: 60px;
+                    width: 60px;
+                    @include shadow-s;
+
+                }
+
+                }
+
+
+
+            }
+
+
+
+            
+            
+            
+           
+
+        }
+
+        
+        
 
         form{
-            background-color: $gray-100;
-            width: 100%;
+            background-color: palevioletred;
+
+            
+            width: 50%;
+            padding: 60px;
+            
+            .content{
+
+
+
+                 
+
+                .input-group{
+                    display: grid;
+                }
+
+
+
+
+
+
+            }
           
             
             
