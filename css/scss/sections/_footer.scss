@@ -1,6 +1,6 @@
 #footer{
 
-    background-color: pink;
+    background-color: white;
 
     text-align: center;
 
@@ -10,6 +10,9 @@
             gap: 30px;
             margin: 60px 0;
             
+            .box {
+                padding: 1px 0;
+            }
         }
 
        
@@ -56,10 +59,33 @@
     .container{
 
         display: flex; 
-
+        
         .content{
 
             
+           
+            p{
+                
+                margin-bottom: 60px;
+            }
+        
+
+            
+            
+
+               
+
+                
+                  
+               
+                
+
+              
+
+
+                
+
+             
 
 
             .logo{
@@ -77,35 +103,64 @@
                     
                 h4{
                     color: white;
+                    margin-top: 17px;
                 }
 
              
-                form{
-
-                    align-items: flex-start;
-
-                    .input-group{
-                        display: grid;
-                    }
-
-
-                    
-
-                } 
+              
 
             }
 
 
     
-            .menu-links{
+        .footer-links{
+            display: flex;
+            
+            
+            
+            
+
+            .web-links{
                 
-                display: grid;
+                
+                padding-top: 60px;
+                
+                padding-right: 100px;
+                padding-left: 100px;
+
+                .links{
+                    padding-bottom: 30px;
+                }
 
 
-                
-                
-                
             }
+
+            .social-media-links{
+                padding-top: 60px;
+               
+                padding-right: 100px;
+
+            }
+
+            .contact-links{
+                padding-top: 60px;
+                
+                padding-right: 100px;
+                .gmail{
+                    text-decoration: underline;
+
+                    
+
+                }
+                
+
+                h5{
+                    color: white
+
+                }
+
+            }
+        }
 
 
     
@@ -124,5 +179,4 @@
 
 }
 
-    
-    
+

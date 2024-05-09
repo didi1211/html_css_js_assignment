@@ -29,6 +29,26 @@ a {
     }
 }
 
+.footer-link { 
+    display: grid;
+    line-height: 150%;
+    font-weight: 600;
+    color: white;
+    font-family: $font-manrope;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.25s ease-in-out;
+    margin-bottom: 10px;
+
+    &:hover,
+    &:active,
+    &:focus,
+    .active {
+        color: $primary !important;
+        text-decoration: none;
+    }
+}
+
 .home-link {
     
     line-height: 130%;
@@ -71,6 +91,8 @@ a {
         color: $primary !important;
         text-decoration: none;
     }
+
+
 
 
 }

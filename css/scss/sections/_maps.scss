@@ -1,59 +1,67 @@
 #maps{
     .container{
+
+        
         display: flex;
-        justify-content: center;
+        
         margin-top: 150px;
-        margin-right: 100px;
+        margin-bottom: 100px;
+
+       
+        
         
 
         
 
         .content{
-            
-            margin-left: 100px;
 
-            h4{
-                padding-bottom: 20px;
-            }
-
-            
-           
-
-            
-
+            margin-left: 60px;
 
             .text{
-
-                padding-bottom: 50px;
-
+                display: flex;
+                gap: 10px;
                 
 
-                .info{
-
-
-                    display: flex;
-                    gap: 10px;
-                    padding-bottom: 10px;
-
+                i{
                     
-                    
+                    padding-top: 5px;
+                    color: $primary;
                 }
+
+                
+                
+                
+
             }
 
-           
+            
+            padding-left: 100px;
 
+            h4{
+                padding-bottom: 15px;
+            }
+
+            .med-2{
+                margin-top: 30px;
+            }
 
 
 
             .apps{
 
-                a{
-                    margin-right: 20px;
+
+
+                margin-top: 70px;
+
                 
 
+                
 
+                a{
+                    margin-right: 20px;
+                   
 
-               
+                   
 
                 }
 

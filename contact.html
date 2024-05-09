@@ -70,7 +70,7 @@
                             <div class="text-1">  
 
                                 <div class="icons">
-                                    <i class="fa-regular fa-envelope"></i>
+                                    <img src="images/icons/email-us.svg">
                                </div> 
                                 <div>
 
@@ -84,7 +84,7 @@
 
                             <div class="text-2">
                                 <div class="icons">  
-                                    <img src="images/icons/add-group.svg">
+                                    <img src="images/icons/careers.svg">
                                </div>
 
                                <div>    
@@ -116,6 +116,7 @@
 
                             <div id="form-specialist" class="input-group">
                                 <label for="form-specialist">Specialist</label>
+
                                 <select id="specialist" name="specialist">
                                     <option value=""></option>
                                     <option value="cardiologist">Cardiologist</option>
@@ -125,14 +126,26 @@
                                 
                             </div>
 
-                            <div id="form-date" class="input-group">
-                                <label for="Date">Date</label>
-                                <input id="Date" type="date">
+                            <div id="form-date-time" class="input-date-time">
+
+                                <div>
+                                    <label for="Date">Date</label>
+                                    <input id="Date" type="date">
+
+                                </div>
+                                
+                                <div>
+                                    <label for="time">Time</label>
+                                    <input id="time" type="time">
+
+                                </div>
+
+                                
+
                             </div>
 
                             <div id="form-time" class="input-group">
-                                <label for="time">Time</label>
-                                <input id="time" type="time">
+                                
                             </div>
 
                             <button class="btn-theme" type="submit">Make an appointment</button>
@@ -164,25 +177,39 @@
 
                                     <div class="text">
 
+                                        <i class="fa-regular fa-location-dot"></i>
+
                                         <div class="info">
-                                            <i class="fa-regular fa-location-dot"></i>
+                                            
                                             <p class="text-s">4517 Washington Ave. Manchester, Kentucky 39495</p>
                                         
                                         </div>
 
+                                    </div>
+
+                                    <div class="text">
+
+                                        <i class="fa-sharp fa-regular fa-phone-volume"></i>
                                         <div class="info"> 
-                                            <i class="fa-sharp fa-regular fa-phone-volume"></i>
+                                       
+
                                             <p class="text-s">(406) 555-0120</p>
                                         </div>
+                                    </div>
+                                    <div class="text">
 
-                                        <div class="info">
-                                            <i class="fa-sharp fa-light fa-clock"></i>
+                                        
+                                        <i class="fa-regular fa-clock"></i>
+                                        
+                                        
+
+                                        <div class="info"> 
+                                            
+                                            
                                             <p class="text-s">Mon - Fri: 9:00 am - 22:00 am</p>
                                             <p class="text-s">Sat - Sun: 9:00 am - 20:00 am</p>
 
                                         </div>
-                                
-
 
 
                                     </div>
@@ -191,32 +218,46 @@
                         
 
 
-                                      <h4>Medical Center 2</h4>
+                                      <h4 class="med-2">Medical Center 2</h4>
 
                                     
+                                        
+
                                     <div class="text">
 
-
+                                        <i class="fa-regular fa-location-dot"></i>
 
                                         <div class="info">
-                                            <i class="fa-regular fa-location-dot"></i>
+                                            
                                             <p class="text-s">4517 Washington Ave. Manchester, Kentucky 39495</p>
                                         
                                         </div>
 
+                                    </div>
+
+                                    <div class="text">
+
+                                        <i class="fa-sharp fa-regular fa-phone-volume"></i>
                                         <div class="info"> 
-                                            <i class="fa-sharp fa-regular fa-phone-volume"></i>
+                                       
+
                                             <p class="text-s">(406) 555-0120</p>
                                         </div>
+                                    </div>
+                                    <div class="text">
 
-                                        <div class="info">
-                                            <i class="fa-sharp fa-light fa-clock"></i>
-                                            <p class="text-s">Mon - Fri: 9:00 am - 22:00 am</p>
+                                        
+                                        <i class="fa-regular fa-clock"></i> 
+                                        
+                                        
+
+                                        <div class="info"> 
+                                            
+                                            
+                                            <p class="text-s">Mon - Fri: 9:00 am - 22:00 amm</p>
                                             <p class="text-s">Sat - Sun: 9:00 am - 20:00 am</p>
 
                                         </div>
-                                
-
 
 
                                     </div>
@@ -224,7 +265,7 @@
  
                              <div class="apps">
     
-                                <!-- blå färg ska komma när man vill klicka på länkarna samma som länkarna i header -->
+                                
         
                                 <a class="fb" href="#"><img src="images/icons/Facebook.svg" alt="fb"></a>
                                 <a class="tw" href="#"><img src="images/icons/Twitter.svg" alt="tw"></a>
@@ -310,22 +351,40 @@
 
                         <p class="text-s">Proin ipsum pharetra, senectus eget scelerisque varius pretium platea velit. Lacus, eget eu vitae nullam proin turpis etiam mi sit. Non feugiat feugiat egestas nulla nec. Arcu tempus, eget elementum dolor ullamcorper sodales ultrices eros. </p>
                         
-                        <form>
+                        
 
-                            <div id="form-email" class="input-group">
-                                <label for="Email">Subscibe to our newsletter</label>
-                                <input id="email" type="email">
+                            <div id="form-subscribe-email" class="input-email">
+
+
+                                <div>
+                                    <label for="Email">Subscibe to our newsletter</label>
+                                   
+
+                                </div>
+                                
+                                <div class="subscribe">
+                                    <input id="email" type="email" placeholder="Your Email">
+                                    <button class="btn-theme" type="submit">Subscribe</button>
+                                </div>
+                                
+                                
                             </div>
 
-                            <button class="btn-theme" type="submit">Subscribe</button>
+
+                        
+
+                            
+                            
+
+                            
 
 
 
-                        </form>
+                        
     
                
     
-                       <p>2024. All rights reserved. Silicon template.</p> 
+                       <p class="text-xs">2024. All rights reserved. Silicon template.</p> 
 
                     </div>
 
@@ -334,37 +393,66 @@
 
          
 
+                        <div class="footer-links">
+
+                                <div class="web-links">
+
+                                    <div class="links">
+
+                                        <a class="footer-link" href="#home.html">Home</a>
+                                        <a class="footer-link" href="#features">Services</a>
+                                        <a class="footer-link" href="news.html">Our Clients</a>
+                                        <a class="footer-link" href="contact.html">Testimonials</a>
+                                        <a class="footer-link" href="#news.html">News</a>
+
+                                    </div>
+
+                                    <div class="terms">
+
+                                        <a class="footer-link" href="contact.html">Terms & Conditions</a>
+                                        <a class="footer-link" href="account.html">Privacy Policy</a>
+
+                                    </div>
+
+                                
+                                    
+
+                                </div>
+
+                                
+                                   
 
 
-                       <div class="menu-links">
-                            <a class="nav-link" href="#showcase">Home</a>
-                            <a class="nav-link" href="#features">Services</a>
-                            <a class="nav-link" href="news.html">Case Studies</a>
-                            <a class="nav-link" href="contact.html">About Us</a>
-                            <a class="nav-link" href="account.html">News & Insights</a>
-                            <a class="nav-link" href="contact.html">Terms & Conditions</a>
-                            <a class="nav-link" href="account.html">Privacy Policy</a>
+                                    
+                                            <div class="social-media-links">
+
+                                            <a class="footer-link" href="#showcase">Facebook</a>
+                                            <a class="footer-link" href="#features">LinkedIn</a>
+                                            <a class="footer-link" href="news.html">Twitter</a>
+                                            <a class="footer-link" href="contact.html">Instagram</a>
+
+                                            </div>
+
+                                        
+                                            
+                                    
+
+                                                        <div class="contact-links">
+
+                                                            
+                                                        <h5>Contact Us</h5>
+                                                        <a class="gmail"href="#showcase">example@gmail.com</a>
+
+                                                        </div>
+                                                    
+                                    
+                                
+
+                                
 
 
-                         </div>
 
-
-                       <div class="menu-links">
-                            <a class="nav-link" href="#showcase">Facebook</a>
-                            <a class="nav-link" href="#features">LinkedIn</a>
-                            <a class="nav-link" href="news.html">Twitter</a>
-                            <a class="nav-link" href="contact.html">Instagram</a>
-                            
-
-                         </div>
-
-                       <div class="menu-links">
-                            <h4>Contact Us</h4>
-                            <a class="nav-link" href="#showcase">example@gmail.com</a>
-                            
-                         
-
-                         </div>
+                        </div>
 
 
                   

@@ -1,6 +1,6 @@
 #contactform{
 
-    background-color: $gray-100;
+    background-image: linear-gradient(to bottom, $gray-100 85%, white 15%);
     
 
     
@@ -17,7 +17,7 @@
             
             margin-right: 100px;
 
-            margin: 100px;
+            margin-top: 40px;
 
            
             
@@ -38,7 +38,8 @@
             }
 
             h1{
-                padding-bottom: 40px;
+                padding-bottom: 60px
+                
             }
 
             .content{
@@ -101,9 +102,11 @@
 
         form{
 
-            background-color: palevioletred;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
             width: 40%;
-            margin-top: 100px;
+            margin-top: 90px;
+            
            
 
             
@@ -113,14 +116,18 @@
                 margin: 50px;
 
                 h2{
-                    margin-bottom: 40px;
+                    margin-bottom: 27px;
 
                 }
 
                 .input-group{
-                    display: grid;
-                    margin-bottom: 20px;
                     
+                    margin-bottom: 15px;
+                    
+                }
+
+                .btn-theme{
+                    margin-top: 30px;
                 }
 
 
