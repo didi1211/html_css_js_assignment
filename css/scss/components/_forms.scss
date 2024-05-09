@@ -13,7 +13,7 @@ form {
                 width: 100%;
                 padding: 10px;
                 border-radius: 8px !important;
-                border: 1px solid $gray-700;
+                border: 1px solid $gray-400;
 
                 
                     color: transparent;
@@ -44,15 +44,16 @@ form {
 
         label {
             width: 100%;
-            font-weight: 700;
+            font-weight: 800;
             margin-bottom: 3px;
+            
         }
         
         input, #specialist {
             width: 100%;
             padding: 10px;
             border-radius: 8px !important;
-            border: 1px solid $gray-700;
+            border: 1px solid $gray-400;
         }
 
         

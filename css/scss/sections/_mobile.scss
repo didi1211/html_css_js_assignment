@@ -1,0 +1,40 @@
+#mobile{
+
+    background-color: $gray-100;
+    padding: 60px 0;
+
+    .content{
+
+        .how-title{
+            text-align: center;
+        }
+    
+        .how-mobile{
+            padding-top: 50px;
+            display: flex;
+            justify-content: space-evenly;
+        }
+    
+        .info{
+            text-align: center;
+          
+            
+            padding-top: 40px;
+            padding-bottom: 60px;
+
+            
+            
+        }
+
+    }
+
+  
+
+    @include md{
+
+    }
+
+    @include lg{
+        
+    }
+}

@@ -1,27 +1,61 @@
 #features {
 
     .container{
+      
         display: flex;
+        margin-bottom: 80px;
 
+        .content{
 
-        .options{
+                h1{
+                    margin-bottom: 40px;
+                }
 
-            display: grid;
-        
+                 margin-left: 100px;
+                    margin-right: 50px;
+                p{
+                    
+                    margin-bottom: 40px;
+                }
 
-            grid-template-columns: 1fr 1fr;
+                .options{
 
-            .features-1{
-                display: flex;
+                   
+                    
+                    display: grid;
                 
+
+                    grid-template-columns: 1fr 1fr;
+
+                    .features-1{
+                        display: flex;
+
+                        img{
+                            margin-bottom: 120px;
+                            margin-right: 20px;
+                        }
+
+                        div{
+                            p{
+                                margin-right: 40px;
+                                text-align: left;
+                            }
+                        }
+
+                        
+                        
+                        
+                    }
+                    
+
                 
-            }
-            
 
-        
+                    
+                }
 
-            
         }
+
+
 
 
 
