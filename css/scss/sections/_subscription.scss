@@ -1,0 +1,61 @@
+
+#subscription{
+
+    
+
+    .container{
+        background: $gray-100;
+        padding: 60px;
+        display: flex;
+        justify-content:space-between;
+
+
+        .sub-text{
+            display: flex;
+            gap: 20px;
+
+           
+            
+        }
+    
+        .sub-email {
+    
+            email{
+                border-radius: 12px;
+            }
+
+
+
+            .email-icon { 
+                color: $gray-400
+                
+            }
+        }
+        
+
+
+
+
+
+
+
+
+        
+        
+    }
+
+   
+
+
+    
+
+    
+
+
+
+
+
+
+
+
+}
