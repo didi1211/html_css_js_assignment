@@ -98,7 +98,7 @@
 
                     </div>
 
-                    <form>
+                    <form onsubmit="handleSubmit(event)" novalidate>
                         
                         <div class="content">
 
@@ -106,37 +106,43 @@
 
                             <div id="form-name" class="input-group">
                                 <label for="Fullname">Fullname</label>
-                                <input id="fullname" type="text">
+                                <input onkeyup="validateName(this)" required id="fullname" type="text">
                             </div>
 
                             <div id="form-email" class="input-group">
                                 <label for="Email">Email address</label>
-                                <input id="email" type="email">
+                                <input onkeyup="validateEmail(this)" required id="email" type="email">
                             </div>
 
                             <div id="form-specialist" class="input-group">
-                                <label for="form-specialist">Specialist</label>
+                                <label required for="form-specialist">Specialist</label>
 
                                 <select id="specialist" name="specialist">
                                     <option value=""></option>
-                                    <option value="cardiologist">Cardiologist</option>
-                                    <option value="dermatologist">Dermatologist</option>
-                                    <option value="neurologist">Neurologist</option>
+                                    <option value="option- 1">option 1</option>
+                                    <option value="option- 2">option 2</option>
+                                    <option value="option- 3">option 3</option>
                                   </select>
                                 
                             </div>
 
+                            <!--ta bort placeholder från date & time-->
+
                             <div id="form-date-time" class="input-date-time">
 
                                 <div>
-                                    <label for="Date">Date</label>
-                                    <input id="Date" type="date">
+                                    <label for="Date">Date</label ;>
+                                    <input required id="Date" type="date">
+                                   
+
+                                   
 
                                 </div>
                                 
                                 <div>
                                     <label for="time">Time</label>
-                                    <input id="time" type="time">
+                                    <input required id="time" type="time">
+                                   
 
                                 </div>
 
@@ -144,9 +150,7 @@
 
                             </div>
 
-                            <div id="form-time" class="input-group">
-                                
-                            </div>
+                            
 
                             <button class="btn-theme" type="submit">Make an appointment</button>
 
@@ -301,40 +305,10 @@
 
 
 
-
-
-
-
         </main>
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+       
 
 
 
@@ -353,7 +327,7 @@
                         
                         
 
-                            <div id="form-subscribe-email" class="input-email">
+                            <form onsubmit="handleSubmit(event)" novalidate id="form-subscribe-email" class="input-email">
 
 
                                 <div>
@@ -363,12 +337,14 @@
                                 </div>
                                 
                                 <div class="subscribe">
-                                    <input id="email" type="email" placeholder="Your Email">
+                                    <input onkeyup="validateEmail(this)" required id="email" type="email" placeholder="Your Email">
                                     <button class="btn-theme" type="submit">Subscribe</button>
                                 </div>
                                 
                                 
-                            </div>
+                            </form>
+
+                            
 
 
                         
@@ -469,31 +445,8 @@
 
 
 
-<script>
-    const toggleMenu = () => {
-        const element = document.getElementById('menu')
-        if (element.style.display === "none") {
-            element.style.display = "block";
-            element.style.color = "#ffffff";
-        }
-        else {
-            element.style.display = "none";
-        }
-    }
+<script src="script.js"></script>
 
-
-    document.getElementById('theme-toggle-switch').addEventListener('change', function(event){
-        if(event.target.checked) {
-            document.body.classList.add('dark-mode');
-            document.body.classList.remove('light-mode');
-        } else {
-            document.body.classList.add('light-mode');
-            document.body.classList.remove('dark-mode');
-        }
-    });
-
-
-</script>
 
 </body>
 </html>
