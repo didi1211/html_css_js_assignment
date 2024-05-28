@@ -9,15 +9,36 @@ const toggleMenu = () => {
     }
 }
 
-document.querySelectorAll('.question .button-circle').forEach(button => {
-    const answer = button.closest('.title').nextElementSibling;
-    button.addEventListener('click', () => {
-        answer.classList.toggle('hide');
-        button.classList.toggle('active');
-        button.querySelector('i').classList.toggle('fa-chevron-down');
-        button.querySelector('i').classList.toggle('fa-chevron-up');
-    });
-});
+
+
+
+
+
+const accordion = document.getElementsByClassName('accordion-group')
+const buttons = accordion[0].querySelectorAll('button')
+
+for (let button of buttons) {
+    if (button.dataset.toggle === 'collapse') {  
+        button.addEventListener('click', () => {
+            button.parentNode.children[1].classList.toggle('fa-chevron-down')
+            button.parentNode.children[1].classList.toggle('fa-chevron-up')     
+            button.parentNode.children[1].classList.toggle('active')        
+
+            let target = button.dataset.toggleTarget        
+            document.getElementById(target).classList.toggle('d-none')
+        })
+    }
+}
+
+
+
+
+
+
+
+const toggle = () => {
+    
+}
 
 document.getElementById('theme-toggle-switch').addEventListener('change', function(event){
     if(event.target.checked) {
@@ -28,8 +49,6 @@ document.getElementById('theme-toggle-switch').addEventListener('change', functi
         document.body.classList.remove('dark-mode');
     }
 });
-
-
 
 
             function handleSubmit(e) {

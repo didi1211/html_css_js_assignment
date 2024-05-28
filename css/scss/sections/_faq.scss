@@ -1,11 +1,12 @@
 #faq{
-
-   height: 100vh;
+    height: 100vh;;
+   
   
     
    .container{
 
     display: flex;
+
     justify-content: space-between;
 
 
@@ -89,73 +90,79 @@
     }
 
    
-
-
-    .questions{
-
+    
+    .accordion-group{
         flex: 2;
         padding-top: 80px;
         padding-bottom: 80px;
         padding-left: 40px;
 
-        .question{
 
-            margin-bottom: 10px;
-            
-            .title{
-
-                display: flex;
-                justify-content: space-between;
-                align-items: center;
-
-                padding: 15px;
-
-                .button-circle.active {
-                    background-color:  $primary !important; 
-                    color: white
-
-                }
-
-                .button-circle {
-                    height: 36px;
-                    width: 36px;
-                    
-                    background-color: $gray-100 !important; 
-                     
-
-                }
-
-
-            
-            }
-            
-            
-            border: 0,5px $gray-100 solid;
-            border-radius: 8px;
+        .question {
+        
+            margin-bottom: 15px;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border: 0,5px $danger solid;
+            border-radius: 8px;
 
-            .title .answer, .hide{
-                
-                display: none;
-               
-                
+
+
+            .heading {
+                position: relative;
+                padding: 10px 10px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+            
+            .heading i {
+                position: absolute;
+                right: 10px;
+                height: 36px;
+                width: 36px;
+                background-color: $gray-100;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 50%;
+
+              
+            }
+            
+            .heading button {
+                position: relative;
+                background-color: transparent;
+                border: none;
+                width: 100%;
+                z-index: 10;
+                text-align: left;
+
+             
+            }
+            i.active {
+                background-color: $primary !important;
+                color: white;
             }
 
 
-            .answer{
-
+            .card-body{
                 padding-bottom: 20px;
                 padding-left: 20px;
                 padding-right: 20px;
-
             }
+
 
 
 
         }
 
-      
+
     }
+
+
+ 
+  
+  
 
    }
 

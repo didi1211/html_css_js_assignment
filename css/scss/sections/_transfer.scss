@@ -2,98 +2,107 @@
 
 
 #transfer {
+
+    
+
+    .container{
+
+        
+        .content {
+
+            display: grid;
+            grid-template-columns: 1fr 1fr;  
+            margin: 100px;
+            
+             
+            grid-template-areas: 
+              "text1 img1"
+              "img2 text2";
+             
+      
+      
+            .btn-theme{
+              margin-top: 40px;
+            }
+              
+                  #pay-img {
+                      
+                      grid-area: img1;
+                      
+                  }
+              
+                  #transfer-img{
+                      
+                      grid-area: img2;
+                      
+                       
+                  }
+              
+                  .info-1 {
+      
+      
+      
+      
+                      h2{
+                          padding-bottom: 30px;
+                          padding-top: 80px;
+                          padding-right: 140px;
+                      }
+                     
+                      grid-area: text1;
+                      text-align: left;  
+                      
+                      #round-checkbox{
+                          padding-right: 5px;
+                      }
+                      
+                  }
+              
+                  .info-2 {
+                     
+                      grid-area: text2;
+                      text-align: left;  
+      
+                      h2{
+                          padding-bottom: 30px;
+                          padding-top: 80px;
+                      }
+      
+                      .texts{
+      
+                          display: flex;
+                          gap: 20px;
+                        
+      
+                          .text1, .text2{ 
+      
+                             
+      
+                              p{
+                                  margin-top: 15px;
+                                  margin-bottom: 0;
+                                  margin-right: 30px;
+                                  
+                              }
+      
+      
+                          }
+      
+                         
+                    
+                    
+                       
+                          
+                        }
+                      
+                  }
+        
+          
+
+    }
     
    
 
-  
-    .content {
-
-      display: grid;
-      grid-template-columns: 1fr 1fr;  
-      margin: 100px;
-      
-       
-      grid-template-areas: 
-        "text1 img1"
-        "img2 text2";
-       
-
-
-      .btn-theme{
-        margin-top: 40px;
-      }
-        
-            #pay-img {
-                
-                grid-area: img1;
-                
-            }
-        
-            #transfer-img{
-                
-                grid-area: img2;
-                
-                 
-            }
-        
-            .info-1 {
-
-
-
-
-                h2{
-                    padding-bottom: 30px;
-                    padding-top: 80px;
-                    padding-right: 140px;
-                }
-               
-                grid-area: text1;
-                text-align: left;  
-                
-                #round-checkbox{
-                    padding-right: 5px;
-                }
-                
-            }
-        
-            .info-2 {
-               
-                grid-area: text2;
-                text-align: left;  
-
-                h2{
-                    padding-bottom: 30px;
-                    padding-top: 80px;
-                }
-
-                .texts{
-
-                    display: flex;
-                    gap: 20px;
-                  
-
-                    .text1, .text2{ 
-
-                       
-
-                        p{
-                            margin-top: 15px;
-                            margin-bottom: 0;
-                            margin-right: 30px;
-                            
-                        }
-
-
-                    }
-
-                   
-              
-              
-                 
-                    
-                  }
-                
-            }
   
     
   

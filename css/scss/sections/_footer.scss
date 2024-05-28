@@ -33,7 +33,22 @@
             gap: 10px;
             margin: 50px 0;
         }
+
+      
         
+        i{
+            color: $gray-800;
+            border-radius: 8px; 
+            padding: 15px;
+            background-color: $gray-100;
+
+            &:hover{
+                background-color: $gray-400 !important;
+                color: rgba(255, 255, 255, 1);
+            }
+            
+        }
+
         p{
             @include text-s
             

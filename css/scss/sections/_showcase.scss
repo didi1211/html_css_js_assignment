@@ -1,5 +1,6 @@
 #showcase {
     background: $gradient-background;
+    
 
     @include lg {
         padding-top: 40px;
@@ -60,11 +61,30 @@
             }
 
             .more {
-                margin-bottom: 20px;
+                margin-bottom: 70px;
                 @include text-m;
+                display: flex;
+                align-items: center;
+
+
+                
+
+                &:hover{
+                    text-decoration: none;
+                    color: $primary;
+
+                }
+                
 
                 i {
                     margin-right: 8px;
+                    background-color: rgba(255, 255, 255, 1) !important;
+
+                    &:hover{
+                        background-color: $gray-400 !important;
+                        color: rgba(255, 255, 255, 1);
+                    }
+                   
                 }
             }
         }
