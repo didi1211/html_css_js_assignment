@@ -321,8 +321,6 @@
                             </div>
 
 
-
-
                             <div class="review-text-btn">
 
                                 <button class="button-circle fa-solid fa-chevron-left"></button>
@@ -456,11 +454,11 @@
                     </div>
                     
 
-                    <form onsubmit="handleSubmit(event)" novalidate id="form-subscribe-email-homepage" class="input-email"> 
+                    <form method="post" onsubmit="handleSubmit(event)" novalidate id="form-subscribe-email-homepage" class="input-email"> 
 
                             <div class="subscribe">
                                 <i class="fa-regular fa-envelope"></i>
-                                <input onkeyup="validateEmail(this)" required id="email" type="email" placeholder="Your Email">
+                                <input onkeyup="validateEmail(this)"  id="email" type="email" placeholder="Your Email" required>
                                 <button class="btn-theme" type="submit">Subscribe</button>
                             </div>
                             
@@ -523,11 +521,6 @@
 
 
     </div> 
-
-
-
-
-
 
 
     <script src="script.js"></script>

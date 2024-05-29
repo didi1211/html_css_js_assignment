@@ -16,11 +16,30 @@
             
         }
         .input-email {
-
             flex: 1;
+
+            i{
+                color: $gray-500;
+                position: absolute;
+                padding-left: 13px;
+                padding-top: 15px;
+            }
+
+            
+
+                #email{
+                    padding-left: 35px !important;
+                 
+                }
+
+           
+
+         
     
            
         }
+
+       
 
 
         

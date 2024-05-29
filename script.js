@@ -10,10 +10,6 @@ const toggleMenu = () => {
 }
 
 
-
-
-
-
 const accordion = document.getElementsByClassName('accordion-group')
 const buttons = accordion[0].querySelectorAll('button')
 
@@ -32,10 +28,6 @@ for (let button of buttons) {
 
 
 
-
-
-
-
 const toggle = () => {
     
 }
@@ -49,6 +41,10 @@ document.getElementById('theme-toggle-switch').addEventListener('change', functi
         document.body.classList.remove('dark-mode');
     }
 });
+
+
+
+
 
 
             function handleSubmit(e) {
@@ -88,8 +84,3 @@ document.getElementById('theme-toggle-switch').addEventListener('change', functi
 
 
    
-  
-
-
-    
-    
