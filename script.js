@@ -28,6 +28,7 @@ for (let button of buttons) {
 
 
 
+
 const toggle = () => {
     
 }
@@ -41,7 +42,6 @@ document.getElementById('theme-toggle-switch').addEventListener('change', functi
         document.body.classList.remove('dark-mode');
     }
 });
-
 
 
 
@@ -62,6 +62,15 @@ document.getElementById('theme-toggle-switch').addEventListener('change', functi
                         case "email":
                             validateEmail(element)
                             break
+                        case "date":
+                            validateDate(element);
+                             break;
+                        case "time":
+                            validateTime(element);
+                             break;
+                         case "select-one": 
+                            validateSelect(element);
+                            break;
                     }
 
                 }
@@ -81,6 +90,33 @@ document.getElementById('theme-toggle-switch').addEventListener('change', functi
             else if (element.value.length < 3)
                 console.log('du måste ange en giltigt e-postadress')
         }
+        function validateDate(element) {
+            
+            if (element.value === "") {
+                console.log('du måste ange ett datum');
+            }
+               
+        }
+        
+        function validateTime(element) {
+            if (element.value === "") {
+                console.log('du måste ange en tid');
+            }
+        }
+        
+        function validateSelect(element) {
+            if (element.value === "")
+                console.log('du måste välja ett alternativ');
+        }
 
 
    
+
+
+
+
+
+
+
+    
+    
