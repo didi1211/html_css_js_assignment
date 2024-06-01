@@ -98,57 +98,38 @@
 
                     </div>
 
-                    <form method="post" onsubmit="handleSubmit(event)" novalidate>
-                        
+                    <form id="appointmentForm" method="post" novalidate>
                         <div class="content">
-
                             <h2>Get Online Consultation</h2>
-
+                
                             <div id="form-name" class="input-group">
-                                <label for="Fullname">Fullname</label>
-                                <input onkeyup="validateName(this)" id="fullname" type="text" required>
+                                <label for="name">Fullname</label>
+                                <input onkeyup="validateName(this)" id="name" type="text" required>
                             </div>
-
+                
                             <div id="form-email" class="input-group">
-                                <label for="Email">Email address</label>
-                                <input onkeyup="validateEmail(this)"  id="email" type="email" required>
+                                <label for="email">Email address</label>
+                                <input onkeyup="validateEmail(this)" id="email" type="email" required>
                             </div>
-
+                
                             <div id="form-specialist" class="input-group">
-                                <label required for="form-specialist">Specialist</label>
-
-                                <select required id="specialist" name="specialist">
+                                <label for="specialist">Specialist</label>
+                                <select id="specialist" name="specialist"  required>
                                     <option value=""></option>
-                                    <option value="option- 1">option 1</option>
-                                    <option value="option- 2">option 2</option>
-                                    <option value="option- 3">option 3</option>
-                                  </select>
-                                
+                                    <option value="1">option 1</option>
+                                    <option value="2">option 2</option>
+                                    <option value="3">option 3</option>
+                                </select>
                             </div>
-
+                
                             <div id="form-date-time" class="input-date-time">
-
-                                <div>
-                                    <label for="Date">Date</label ;>
-                                    <input required id="Date" type="date">
-
-                                </div>
-                                
-                                <div>
-                                    <label for="time">Time</label>
-                                    <input required id="time" type="time">
-                                </div>
-
-                                
-
+                                <label for="dateTime">Date and Time:</label>
+                                <input type="datetime-local" id="dateTime" name="dateTime" required>
                             </div>
-
-                            
-
+                
                             <button class="btn-theme" type="submit">Make an appointment</button>
-
-
                         </div>
+                   
 
 
                     </form>
@@ -276,19 +257,6 @@
                     </div>
 
 
-                        
-
-                  
-                           
-
-
-
-                          
-
-
-                    
-
-
 
                     
 
@@ -320,28 +288,21 @@
                         
                         
 
-                            <form method="post" onsubmit="handleSubmit(event)" novalidate id="form-subscribe-email" class="input-email">
-
-
+                      
+                            <form method="post" id="subscriptionFormContact" class="input-email" novalidate>
                                 <div>
-                                    <label for="Email">Subscibe to our newsletter</label>
-                                   
-
+                                    <label for="subscribe-email">Subscribe to our newsletter</label>
                                 </div>
-                                
+                        
                                 <div class="subscribe">
                                     <i class="fa-regular fa-envelope"></i>
-                                    <input onkeyup="validateEmail(this)" required id="email" type="email" placeholder="Your Email">
+                                    <input onkeyup="validateEmail(this)" required name="email" type="email" placeholder="Your email" id="subscribe-email" required>
                                     <button class="btn-theme" type="submit">Subscribe</button>
                                 </div>
-                                
-                                
                             </form>
+                        </form>
 
                             
-
-
-                        
                
     
                        <p class="text-xs">2024. All rights reserved. Silicon template.</p> 
@@ -374,34 +335,27 @@
 
                                     </div>
 
-                                
-                                    
+
 
                                 </div>
-
-                                
-                                   
-
 
                                     
                                             <div class="social-media-links">
 
-                                            <a class="footer-link" href="#showcase">Facebook</a>
-                                            <a class="footer-link" href="#features">LinkedIn</a>
-                                            <a class="footer-link" href="news.html">Twitter</a>
-                                            <a class="footer-link" href="contact.html">Instagram</a>
+                                                <a class="footer-link" href="#showcase">Facebook</a>
+                                                <a class="footer-link" href="#features">LinkedIn</a>
+                                                <a class="footer-link" href="news.html">Twitter</a>
+                                                <a class="footer-link" href="contact.html">Instagram</a>
 
                                             </div>
 
-                                        
-                                            
-                                    
+
 
                                                         <div class="contact-links">
 
                                                             
-                                                        <h5>Contact Us</h5>
-                                                        <a class="gmail"href="#showcase">example@gmail.com</a>
+                                                            <h5>Contact Us</h5>
+                                                            <a class="gmail"href="#showcase">example@gmail.com</a>
 
                                                         </div>
                                                     
@@ -429,7 +383,12 @@
 
 
 
-<script src="script.js"></script>
+      <script src="contact.js">
+      
+                
+    
+
+    </script>
 
 
 </body>

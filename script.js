@@ -1,14 +1,3 @@
-const toggleMenu = () => {
-    const element = document.getElementById('menu')
-    if (element.style.display === "none") {
-        element.style.display = "block";
-        element.style.color = "#ffffff";
-    }
-    else {
-        element.style.display = "none";
-    }
-}
-
 
 const accordion = document.getElementsByClassName('accordion-group')
 const buttons = accordion[0].querySelectorAll('button')
@@ -27,12 +16,6 @@ for (let button of buttons) {
 }
 
 
-
-
-const toggle = () => {
-    
-}
-
 document.getElementById('theme-toggle-switch').addEventListener('change', function(event){
     if(event.target.checked) {
         document.body.classList.add('dark-mode');
@@ -44,79 +27,45 @@ document.getElementById('theme-toggle-switch').addEventListener('change', functi
 });
 
 
+const handleSubmitSubscription = async (e) => {
+    e.preventDefault();
+    console.clear();
 
+    if (!validateEmail(document.getElementById('subscribe-email'))) {
+        console.warn('Formuläret har fel. Korrigera felen innan du skickar.');
+        return;
+    }
 
+    const email = document.getElementById('subscribe-email').value;
+    const subscription = { email };
 
-            function handleSubmit(e) {
-            e.preventDefault()
-            console.clear()
+    console.log('Skickar prenumerationsdata:', JSON.stringify(subscription));
 
-            for(let element of e.target) {
+    try {
+        const response = await fetch('https://localhost:7161/api/NewsletterSubscription', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(subscription)
+        });
 
-                if (element.required) {
+        response.ok ? console.log('Du har prenumererat!!.') : console.warn('Prenumerationen misslyckades.');
+    } catch (error) {
+        console.error('Fel:', error.message || 'Okänt fel');
+    }
+};
 
-                    switch(element.type) {
-                        case "text":
-                            validateName(element)
-                            break
-                        case "email":
-                            validateEmail(element)
-                            break
-                        case "date":
-                            validateDate(element);
-                             break;
-                        case "time":
-                            validateTime(element);
-                             break;
-                         case "select-one": 
-                            validateSelect(element);
-                            break;
-                    }
-
-                }
-            }
+const validateForm = (form) => {
+    let isValid = true;
+    for (let element of form) {
+        if (element.required && element.type === "email") {
+            isValid = validateEmail(element) && isValid;
         }
-
-        function validateName(element) {
-            if (element.value.length === 0)
-                console.log('du måste ange ett namn')
-            else if (element.value.length < 2)
-                console.log('du måste ange ett giltigt namn')
-        }
-
-        function validateEmail(element) {
-            if (element.value.length === 0)
-                console.log('du måste ange en e-postadress')
-            else if (element.value.length < 3)
-                console.log('du måste ange en giltigt e-postadress')
-        }
-        function validateDate(element) {
-            
-            if (element.value === "") {
-                console.log('du måste ange ett datum');
-            }
-               
-        }
-        
-        function validateTime(element) {
-            if (element.value === "") {
-                console.log('du måste ange en tid');
-            }
-        }
-        
-        function validateSelect(element) {
-            if (element.value === "")
-                console.log('du måste välja ett alternativ');
-        }
+    }
+    return isValid;
+};
+const validateEmail = (element) => element.value.length > 4 || (console.log('Du måste ange en giltig e-postadress'), false);
 
 
-   
-
-
-
-
-
-
-
-    
-    
+document.addEventListener('DOMContentLoaded', () => {
+    document.getElementById('subscriptionFormContact')?.addEventListener('submit', handleSubmitSubscription);
+});
