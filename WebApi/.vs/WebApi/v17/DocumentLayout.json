@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|c:\\users\\abc\\downloads\\assignment\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|c:\\users\\abc\\downloads\\assignment\\webapi\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|solutionrelative:controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|c:\\users\\abc\\downloads\\assignment\\webapi\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|solutionrelative:services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|c:\\users\\abc\\downloads\\assignment\\webapi\\repositories\\repo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|solutionrelative:repositories\\repo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|c:\\users\\abc\\downloads\\assignment\\webapi\\contexts\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|solutionrelative:contexts\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|c:\\users\\abc\\downloads\\assignment\\webapi\\entities\\appointmententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|solutionrelative:entities\\appointmententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|c:\\users\\abc\\downloads\\assignment\\webapi\\models\\appointmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|solutionrelative:models\\appointmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|c:\\users\\abc\\downloads\\assignment\\webapi\\factories\\appointmentfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3583FC05-A581-4C4E-8274-8D0353CE334D}|WebApi.csproj|solutionrelative:factories\\appointmentfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Contexts\\DataContext.cs",
+              "RelativeDocumentMoniker": "Contexts\\DataContext.cs",
+              "ToolTip": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Contexts\\DataContext.cs",
+              "RelativeToolTip": "Contexts\\DataContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T09:55:01.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Services\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "Services\\AppointmentService.cs",
+              "ToolTip": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Services\\AppointmentService.cs",
+              "RelativeToolTip": "Services\\AppointmentService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T09:44:29.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Repo.cs",
+              "DocumentMoniker": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Repositories\\Repo.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repo.cs",
+              "ToolTip": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Repositories\\Repo.cs",
+              "RelativeToolTip": "Repositories\\Repo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T09:34:33.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Controllers\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AppointmentController.cs",
+              "ToolTip": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Controllers\\AppointmentController.cs",
+              "RelativeToolTip": "Controllers\\AppointmentController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T09:30:37.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppointmentEntity.cs",
+              "DocumentMoniker": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Entities\\AppointmentEntity.cs",
+              "RelativeDocumentMoniker": "Entities\\AppointmentEntity.cs",
+              "ToolTip": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Entities\\AppointmentEntity.cs",
+              "RelativeToolTip": "Entities\\AppointmentEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T09:15:13.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-29T12:40:59.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppointmentFactory.cs",
+              "DocumentMoniker": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Factories\\AppointmentFactory.cs",
+              "RelativeDocumentMoniker": "Factories\\AppointmentFactory.cs",
+              "ToolTip": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Factories\\AppointmentFactory.cs",
+              "RelativeToolTip": "Factories\\AppointmentFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T09:32:55.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppointmentModel.cs",
+              "DocumentMoniker": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Models\\AppointmentModel.cs",
+              "RelativeDocumentMoniker": "Models\\AppointmentModel.cs",
+              "ToolTip": "C:\\Users\\ABC\\Downloads\\assignment\\WebApi\\Models\\AppointmentModel.cs",
+              "RelativeToolTip": "Models\\AppointmentModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T09:12:54.06Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
