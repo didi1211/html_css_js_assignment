@@ -2,7 +2,7 @@ form {
     display: grid;
  
     #form-date-time{
-        display: flex;
+        
         font-weight: 700;
         margin-bottom: 3px;
 
@@ -13,23 +13,14 @@ form {
                 width: 100%;
                 padding: 10px;
                 border-radius: 8px !important;
-                border: 1px solid $gray-400;
-                
-
-                
-                    
-                
+                border: 1px solid $gray-400; 
 
             }
 
-            #time{
-                width: 135%;
-            }
 
-            
 
             label {
-                width: 160%;
+                width: 100%;
                 font-weight: 700;
                 margin-bottom: 3px;
 
@@ -68,7 +59,7 @@ form {
 
 }
 
-#form-subscribe-email{
+#subscriptionFormContact{
 
     margin-top: 50px;
 
@@ -87,11 +78,11 @@ form {
         
         input {
             width: 60%;
-            padding: 8px;
             border-radius: 8px 0px 0px 8px !important;
             border: 1px solid $gray-800;
             background-color: transparent;
             color: rgba(255, 255, 255, 1)
+           
             
      
             
@@ -110,7 +101,7 @@ form {
  
     
 }
-#form-subscribe-email-homepage{
+#subscriptionFormHome{
 
     margin-top: 50px;
 
